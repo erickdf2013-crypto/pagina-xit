@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel XIT</title>
+<style>
+body{font-family:Arial;background:#111;color:#fff;margin:0}
+.container{max-width:900px;margin:auto;padding:20px}
+h1{color:#00ff88}
+.btn{display:inline-block;padding:15px 25px;background:#00ff88;color:#000;text-decoration:none;font-weight:bold;border-radius:8px}
+.box{background:#1b1b1b;padding:20px;margin:20px 0;border-radius:10px}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>PAINEL XIT PARA IOS E ANDROID</h1>
+
+<div class="box">
+<p>O melhor painel FULL RED para games mobile.</p>
+<ul>
+<li>Funciona no Android</li>
+<li>Funciona no iOS</li>
+<li>Funciona em emulador</li>
+<li>100% Full Red</li>
+<li>Sem lag</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Preço: R$ 29,90</h2>
+<p>Garantia de 7 dias</p>
+<a class="btn" href="https://wa.me/5561981712824">COMPRAR NO WHATSAPP</a>
+</div>
+
+</div>
+
+</body>
+</html>
